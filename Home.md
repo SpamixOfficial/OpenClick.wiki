@@ -1,6 +1,6 @@
 # Welcome to the OpenClick wiki!
 
-Here I will be answering some question!
+Here I will be answering some questions!
 
 # FAQ
 
